@@ -86,7 +86,7 @@ export default function Layout() {
                   )}
                 </Link>
               ))}
-              <Link to="/contact" className="btn-primary text-xs py-3 px-6" style={{ fontFamily: "'Inter', sans-serif" }}>
+              <Link to="/book" className="btn-primary text-xs py-3 px-6" style={{ fontFamily: "'Inter', sans-serif" }}>
                 Book Consultation
               </Link>
             </nav>
@@ -127,7 +127,7 @@ export default function Layout() {
                 </Link>
               ))}
               <div className="pt-2">
-                <Link to="/contact" className="btn-primary w-full justify-center">
+                <Link to="/book" className="btn-primary w-full justify-center">
                   Book Consultation
                 </Link>
               </div>
@@ -173,9 +173,9 @@ export default function Layout() {
                 Quick Links
               </h4>
               <ul className="space-y-3">
-                {[['/', 'Home'], ['/numerology', 'Numerology'], ['/gallery', 'Art Gallery'], ['/contact', 'Contact']].map(([href, label]) => (
+                {[['/', 'Home'], ['/numerology', 'Numerology'], ['/gallery', 'Art Gallery'], ['/contact', 'Contact'], ['/admin/login', 'Sign In']].map(([href, label]) => (
                   <li key={href}>
-                    <Link to={href} className="text-sm hover:text-yellow-400 transition-colors no-underline" style={{ color: 'rgba(255,255,255,0.55)' }}>
+                    <Link to={href} className="text-xs hover:text-yellow-400 transition-colors no-underline" style={{ color: 'rgba(255,255,255,0.55)' }}>
                       {label}
                     </Link>
                   </li>

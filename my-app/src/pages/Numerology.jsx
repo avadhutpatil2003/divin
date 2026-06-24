@@ -30,7 +30,6 @@ const packages = [
     features: ['Compatibility Report', 'Strengths & Challenges', 'Communication Style', 'Future Cycles'],
   },
 ];
-
 const principles = [
   { number: '01', title: 'Birth Numbers', desc: 'Your birth date reveals your core life path and innate personality traits that guide your journey.' },
   { number: '02', title: 'Name Vibrations', desc: 'Every letter carries a frequency. Your name\'s vibration shapes your destiny and potential.' },
@@ -41,7 +40,6 @@ const principles = [
 export default function Numerology() {
   return (
     <div>
-
       {/* ─── Hero ─── */}
       <section
         className="relative min-h-[70vh] flex items-end pb-0 overflow-hidden"
@@ -71,7 +69,6 @@ export default function Numerology() {
           </div>
         </div>
       </section>
-
       {/* ─── Philosophy ─── */}
       <section className="py-28 px-6 lg:px-12" style={{ background: '#faf9f6' }}>
         <div className="max-w-7xl mx-auto">
@@ -93,12 +90,11 @@ export default function Numerology() {
                 </p>
               </div>
               <div className="mt-8">
-                <Link to="/contact" className="btn-primary">
+                <Link to="/book" className="btn-primary">
                   Book a Session <ArrowRight size={16} />
                 </Link>
               </div>
             </motion.div>
-
             <motion.div {...fadeUp(0.2)} className="grid grid-cols-2 gap-4">
               {principles.map((p, i) => (
                 <motion.div
@@ -135,7 +131,6 @@ export default function Numerology() {
           </div>
         </div>
       </section>
-
       {/* ─── Packages ─── */}
       <section className="py-28 px-6 lg:px-12" style={{ background: '#f5f0e8' }}>
         <div className="max-w-7xl mx-auto">
@@ -196,7 +191,7 @@ export default function Numerology() {
                   ))}
                 </ul>
                 <Link
-                  to="/contact"
+                  to="/book"
                   className={pkg.highlight ? 'btn-primary w-full justify-center' : 'btn-outline-light w-full justify-center'}
                   style={{ display: 'flex' }}
                 >

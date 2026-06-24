@@ -92,7 +92,7 @@ export default function Home() {
                 <Link to="/numerology" className="btn-primary">
                   Explore Numerology <ArrowRight size={16} />
                 </Link>
-                <Link to="/contact" className="btn-outline">
+                <Link to="/book" className="btn-outline">
                   Book a Session
                 </Link>
               </motion.div>
@@ -345,7 +345,7 @@ export default function Home() {
             Schedule a personalized numerology consultation and begin your journey toward clarity, purpose, and transformation.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
-            <Link to="/contact" className="btn-primary">
+            <Link to="/book" className="btn-primary">
               Book a Consultation <ArrowRight size={16} />
             </Link>
             <Link to="/numerology" className="btn-outline">

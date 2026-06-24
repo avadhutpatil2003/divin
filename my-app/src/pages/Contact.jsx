@@ -1,8 +1,9 @@
 import { motion } from 'framer-motion';
 import { useState } from 'react';
-import { Mail, MessageCircle, Phone, Send, CheckCircle, Loader2 } from 'lucide-react';
+import { Mail, MessageCircle, Phone, Send, CheckCircle, Loader2, ChevronDown } from 'lucide-react';
 import { db } from '../firebase/config';
 import { collection, addDoc, serverTimestamp } from 'firebase/firestore';
+import CustomSelect from '../components/CustomSelect';
 
 const fadeUp = (delay = 0) => ({
   initial: { opacity: 0, y: 30 },
@@ -247,25 +248,17 @@ export default function Contact() {
                         <label className="block text-xs font-semibold uppercase tracking-wider mb-2" style={{ color: '#12103a', letterSpacing: '0.1em' }}>
                           Service Interest
                         </label>
-                        <select
+                        <CustomSelect
                           name="service"
                           value={form.service}
                           onChange={handleChange}
-                          className="w-full px-4 py-3.5 rounded-xl text-sm outline-none transition-all"
-                          style={{
-                            border: '1.5px solid rgba(18,16,58,0.12)',
-                            color: '#12103a',
-                            background: '#faf9f6',
-                            fontFamily: "'Inter', sans-serif",
-                          }}
-                          onFocus={e => { e.target.style.borderColor = '#c9a84c'; e.target.style.boxShadow = '0 0 0 3px rgba(201,168,76,0.08)'; }}
-                          onBlur={e => { e.target.style.borderColor = 'rgba(18,16,58,0.12)'; e.target.style.boxShadow = 'none'; }}
-                        >
-                          <option>Numerology Consultation</option>
-                          <option>Art Gallery Inquiry</option>
-                          <option>Report Follow-Up / Feedback</option>
-                          <option>Other</option>
-                        </select>
+                          options={[
+                            'Numerology Consultation',
+                            'Art Gallery Inquiry',
+                            'Report Follow-Up / Feedback',
+                            'Other'
+                          ]}
+                        />
                       </div>
 
                       <div>

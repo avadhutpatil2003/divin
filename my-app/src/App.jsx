@@ -9,6 +9,7 @@ import Home from './pages/Home';
 import Numerology from './pages/Numerology';
 import Gallery from './pages/Gallery';
 import Contact from './pages/Contact';
+import BookSession from './pages/BookSession';
 
 // Admin Pages
 import Login from './pages/admin/Login';
@@ -30,6 +31,7 @@ function App() {
             <Route path="numerology" element={<Numerology />} />
             <Route path="gallery" element={<Gallery />} />
             <Route path="contact" element={<Contact />} />
+            <Route path="book" element={<BookSession />} />
           </Route>
 
           {/* Admin Routes */}
